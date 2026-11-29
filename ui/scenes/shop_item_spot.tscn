@@ -34,16 +34,6 @@ grow_vertical = 2
 layout_mode = 2
 size_flags_horizontal = 3
 
-[node name="Control" type="Control" parent="HBoxContainer/VBoxContainer2" unique_id=1946116928]
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-
-[node name="Control3" type="Control" parent="HBoxContainer/VBoxContainer2" unique_id=2002177492]
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
-
 [node name="image_btn" type="Button" parent="HBoxContainer/VBoxContainer2" unique_id=118189239]
 texture_filter = 1
 layout_mode = 2
@@ -53,11 +43,6 @@ size_flags_stretch_ratio = 0.83
 theme_override_styles/normal = SubResource("StyleBoxEmpty_224sj")
 icon = ExtResource("1_r7a2n")
 expand_icon = true
-
-[node name="Control2" type="Control" parent="HBoxContainer/VBoxContainer2" unique_id=854059017]
-layout_mode = 2
-size_flags_horizontal = 3
-size_flags_vertical = 3
 
 [node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer" unique_id=891616968]
 layout_mode = 2

@@ -9,6 +9,8 @@ func _ready() -> void:
 	PopManager.reset_pops()
 	clear_sheet()
 	set_sheet()
+	BraceletManager.calc_pop_chance()
+	print(PopManager.pop_chance)
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
